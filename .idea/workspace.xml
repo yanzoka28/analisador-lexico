@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d318116f-5214-4e44-a925-3de641698b45" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Analisador Lexico2019rene.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Analisador Lexico2019rene.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Programa.lex" beforeDir="false" afterPath="$PROJECT_DIR$/Programa.lex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bin/com/Auxiliares/AnalisadorLexico.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/bin/com/Auxiliares/PalavrasChave.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/bin/com/Auxiliares/Simbolos.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/bin/com/Auxiliares/TESTA.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/bin/com/Auxiliares/Token.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/bin/com/Erro/LexerException.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/bin/com/Principal/TestaAnalisadorLexico.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/Auxiliares/AnalisadorLexico.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/Auxiliares/AnalisadorLexico.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/Auxiliares/PalavrasChave.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/Auxiliares/PalavrasChave.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/Auxiliares/Simbolos.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/Auxiliares/Simbolos.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/Auxiliares/TESTA.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/Auxiliares/Token.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/Auxiliares/Token.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/Erro/LexerException.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/Erro/LexerException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/Principal/TestaAnalisadorLexico.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/Principal/TestaAnalisadorLexico.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "yanzoka28"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/renegadelhaedu/analisadorlexico.git",
+    "accountId": "d996e714-3b69-4d40-ba7e-1000049bda8e"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="34LADfHOnzciye5cM96l1gNsLPr" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.TestaAnalisadorLexico.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/yanzo28k/Documentos/Faculdade/P6/Compiladores/AnalisadorLexico2019reneOriginal",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d318116f-5214-4e44-a925-3de641698b45" name="Changes" comment="" />
+      <created>1760982359633</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1760982359633</updated>
+      <workItem from="1761758668955" duration="8458000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
